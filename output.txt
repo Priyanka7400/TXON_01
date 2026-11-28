@@ -1,0 +1,3 @@
+- AI is reshaping sectors such as healthcare, finance, and education by automating routine tasks, improving decision‑making, and spurring innovation through data‑driven insights.  
+- Machine‑learning models sift through large datasets to uncover patterns and outcomes, enabling faster, more accurate, and evidence‑based decisions.  
+- The rapid spread of AI tools raises ethical issues—data privacy, algorithmic bias, and job displacement—underscoring the necessity for responsible development and robust governance frameworks.
